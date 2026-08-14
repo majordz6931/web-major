@@ -1,51 +1,113 @@
-MAJOR AM 360 🖥️🔥
-Ubuntu Desktop via Web
+# 🖥️ Ubuntu Desktop via Web
 
-مشروع MAJOR AM 360 لتشغيل سطح مكتب Ubuntu كامل داخل المتصفح باستخدام Docker وXFCE وnoVNC.
+A fully customizable **Ubuntu Desktop environment running inside Docker**, powered by **XFCE** and accessible directly from your web browser through **noVNC**.
 
-تم تصميم المشروع ليعطيك تجربة Desktop سهلة وسريعة، ويمكن الوصول إليه مباشرة من المتصفح بدون الحاجة إلى تثبيت سطح المكتب على جهازك.
+The project provides a lightweight and convenient desktop experience without requiring Ubuntu or XFCE to be installed directly on the host machine.
 
-🚀 Features
-🖥️ Ubuntu Desktop عبر المتصفح
-🌐 الوصول إلى سطح المكتب باستخدام noVNC
-🎨 واجهة مخصصة باسم MAJOR AM 360
-🖼️ خلفية مخصصة
-⚡ أداء خفيف وسريع
-🐳 يعمل باستخدام Docker
-🔧 قابل للتعديل والتخصيص
-🖥️ دعم دقة Full HD
-🌍 إمكانية تشغيله على VPS أو Cloud
-🎨 MAJOR AM 360
+## 🚀 Features
 
-هذا المشروع جزء من مشاريع MAJOR AM 360 الخاصة بـ Gaming, Streaming & Technology.
+* 🖥️ Full Ubuntu Desktop environment
+* 🌐 Browser-based access with noVNC
+* 🐳 Docker-based deployment
+* 🎨 Custom desktop branding and appearance
+* 🖼️ Custom wallpaper support
+* ⚡ Lightweight and responsive XFCE environment
+* 🖥️ Full HD resolution support
+* 🌍 Suitable for VPS and cloud environments
+* 🔧 Easy to modify and customize
+* 📦 Simple project structure
 
-Brand: MAJOR AM 360
-Creator: MAJOR AM
-Project: MAJOR AM 360 Desktop
+## 🖥️ Desktop Environment
 
-📁 Project Files
+The desktop is based on **Ubuntu 22.04** with the **XFCE** desktop environment, providing a fast and lightweight graphical interface suitable for remote systems.
+
+Access your desktop directly from a browser without installing a complete graphical environment on your local machine.
+
+## 🎨 Customization
+
+The project can be easily adapted to your own requirements.
+
+You can customize:
+
+* Desktop wallpaper
+* Desktop name and branding
+* XFCE appearance
+* Screen resolution
+* Installed applications
+* Themes and icons
+* Browser-accessible desktop interface
+* Additional system tools and utilities
+
+## 🐳 Docker
+
+The environment is designed to run inside a Docker container, making deployment simple and portable across compatible systems.
+
+Typical deployment flow:
+
+```bash
+docker build -t ubuntu-desktop .
+docker run -d -p 6080:6080 ubuntu-desktop
+```
+
+Once the container is running, the desktop can be accessed through a web browser using the configured noVNC port.
+
+## 📁 Project Structure
+
+```text
 MAJOR-AM-360/
 ├── Dockerfile
 ├── screenshot.jpg
 └── README.md
-⚙️ Customization
+```
 
-يمكنك تعديل المشروع حسب احتياجاتك، مثل:
+## 🌍 VPS & Cloud
 
-تغيير خلفية سطح المكتب
-تغيير اسم المشروع
-تعديل شكل XFCE
-تغيير دقة الشاشة
-إضافة البرامج التي تحتاجها
-تخصيص الواجهة بالكامل
-🖥️ Desktop
+This project is suitable for:
 
-MAJOR AM 360 DESKTOP
+* VPS servers
+* Cloud instances
+* Remote development environments
+* Personal desktop servers
+* Testing environments
+* Browser-accessible Linux workspaces
 
-Your Desktop. Your Setup. Your Style. 🔥
+## 🖥️ Project Identity
 
-👑 MAJOR AM 360
+**Brand:** MAJOR AM 360
+**Creator:** MAJOR AM
+**Project:** Web Desktop Environment
 
-Gaming • Streaming • Technology
+> Your Desktop. Your Setup. Your Style.
 
-© 2026 MAJOR AM 360 — All Rights Reserved.
+### Gaming • Streaming • Technology
+
+---
+
+## 📸 Screenshot
+
+Add your desktop preview to the repository:
+
+```text
+screenshot.jpg
+```
+
+You can also display it directly in this README:
+
+```markdown
+![Desktop Preview](screenshot.jpg)
+```
+
+## ⚙️ Requirements
+
+Before running the project, make sure you have:
+
+* Docker
+* A compatible Linux/VPS environment
+* A modern web browser
+* Sufficient RAM and CPU resources for your selected applications
+
+## 📄 License
+
+This project is provided for personal and educational use.
+
+© 2026 MAJOR AM 360. All Rights Reserved.
